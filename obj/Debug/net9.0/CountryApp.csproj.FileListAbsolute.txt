@@ -1,0 +1,4 @@
+C:\Users\bbodu\OneDrive\Desktop\DEV PATH\GIT\SampleApp\CountryApp\obj\Debug\net9.0\CountryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bbodu\OneDrive\Desktop\DEV PATH\GIT\SampleApp\CountryApp\obj\Debug\net9.0\CountryApp.AssemblyInfoInputs.cache
+C:\Users\bbodu\OneDrive\Desktop\DEV PATH\GIT\SampleApp\CountryApp\obj\Debug\net9.0\CountryApp.AssemblyInfo.cs
+C:\Users\bbodu\OneDrive\Desktop\DEV PATH\GIT\SampleApp\CountryApp\obj\Debug\net9.0\CountryApp.csproj.CoreCompileInputs.cache
